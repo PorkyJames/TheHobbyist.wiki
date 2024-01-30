@@ -4,9 +4,8 @@ A website that is similar to a Social Media website but for hobbies that people 
 
 ## Users
 - Users can sign up, log in, and log out.
-- Users can use a demo log in to create boards/lists and collaborate on shared boards.
 - Changes made by the user will not persist without logging in
-- Logged in users are directed to their personal boards.
+- Logged in users are directed to the main home page.
 - Logged out users are directed to a the home page.
 
 ## Profiles
