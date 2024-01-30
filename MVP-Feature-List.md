@@ -4,9 +4,9 @@ A website that is similar to a Social Media website but for hobbies that people 
 
 ## Users
 - Users can sign up, log in, and log out.
-- Changes made by the user will not persist without logging in
+- Changes made by the user will not persist without logging in.
 - Logged in users are directed to the main home page.
-- Logged out users are directed to a the home page.
+- Logged out users are directed to the main home page.
 
 ## Profiles
 - Users can create a new Profile via Sign Up
