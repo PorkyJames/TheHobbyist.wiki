@@ -11,7 +11,6 @@ Table users {
   lastName varchar
 }
 
-
 Table profiles {
   id integer [pk]
   user_id integer [ref: > users.id]
@@ -19,7 +18,6 @@ Table profiles {
   mbti varchar
   bio text
 }
-
 
 Table hobbies {
   id integer [pk]
@@ -30,14 +28,12 @@ Table hobbies {
   updated_at timestamp
 }
 
-
 Table bookmarks {
   id integer [pk]
   user_id integer [ref: > users.id]
   hobby_id integer [ref: > hobbies.id]
   created_at timestamp
 }
-
 
 Table reviews {
   id integer [pk]
